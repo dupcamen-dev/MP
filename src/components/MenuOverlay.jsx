@@ -4,7 +4,7 @@ import Logo from './Logo';
 import LangSwitch from './LangSwitch';
 import { ArrowRight, Close } from './Icons';
 import { useI18n } from '../i18n';
-import { CONTACT, NAV, cap, noArrow, scrollToId } from '../utils';
+import { CONTACT, NAV, cap, noArrow, scrollToId, whatsappUrl } from '../utils';
 import { lockScroll } from '../smoothScroll';
 import { Roll } from './Motion';
 
@@ -79,6 +79,7 @@ export default function MenuOverlay({ open, onClose, onBook, user, onSignOut }) 
             </span>
           ) : (
             <span style={{ display: 'flex', gap: 16 }}>
+              <a href={whatsappUrl(t('waText'))} target="_blank" rel="noopener noreferrer" tabIndex={open ? 0 : -1}>WhatsApp</a>
               <a href={CONTACT.telegram} target="_blank" rel="noopener noreferrer" tabIndex={open ? 0 : -1}>Telegram</a>
               <a href={`mailto:${CONTACT.email}`} tabIndex={open ? 0 : -1}>Email</a>
             </span>

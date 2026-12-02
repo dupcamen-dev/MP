@@ -1,7 +1,7 @@
 import Reveal from './Reveal';
 import { ArrowRight } from './Icons';
 import { useI18n } from '../i18n';
-import { CONTACT, noArrow } from '../utils';
+import { CONTACT, noArrow, whatsappUrl } from '../utils';
 import { Roll, SplitWords } from './Motion';
 
 export default function Cta({ onBook }) {
@@ -22,6 +22,9 @@ export default function Cta({ onBook }) {
             <Roll>{noArrow(t('bookWeek'))}</Roll>
             <ArrowRight />
           </button>
+          <a className="btn btn--ghost-dark btn--lg" href={whatsappUrl(t('waText'))} target="_blank" rel="noopener noreferrer">
+            <Roll>{t('ctaWhatsapp')}</Roll>
+          </a>
           <a className="btn btn--ghost-dark btn--lg" href={CONTACT.telegram} target="_blank" rel="noopener noreferrer">
             <Roll>{t('ctaTelegram')}</Roll>
           </a>

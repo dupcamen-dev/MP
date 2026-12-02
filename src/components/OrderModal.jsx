@@ -4,6 +4,7 @@ import { useI18n } from '../i18n';
 import { Check, Close } from './Icons';
 import { cap } from '../utils';
 import { lockScroll } from '../smoothScroll';
+import { track } from '../analytics';
 
 export default function OrderModal({ onClose }) {
   const [form, setForm] = useState({ project: '', contact: '', website: '' });
@@ -13,6 +14,8 @@ export default function OrderModal({ onClose }) {
   const { t, locale } = useI18n();
   const uid = useId();
   const dialogRef = useRef(null);
+
+  useEffect(() => { track('lead_form_open'); }, []);
 
   // Escape to close, lock page scroll, keep focus inside the dialog.
   useEffect(() => {
@@ -56,6 +59,7 @@ export default function OrderModal({ onClose }) {
         }),
       });
       if (!res.ok) throw new Error();
+      track('generate_lead', { method: 'form', locale });
       setDone(true);
     } catch {
       // Never claim success unless the server confirmed delivery.

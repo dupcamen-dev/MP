@@ -4,11 +4,13 @@ import { useI18n } from '../i18n';
 import { cap } from '../utils';
 import { SplitWords } from './Motion';
 
+export const FAQ_INDEXES = [5, 6, 0, 1, 2, 3, 4];
+
 export default function Faq() {
   const { t } = useI18n();
   const [open, setOpen] = useState(0);
   const uid = useId();
-  const items = [0, 1, 2, 3, 4].map((i) => ({ q: t(`faqQ${i}`), a: t(`faqA${i}`) }));
+  const items = FAQ_INDEXES.map((i) => ({ q: t(`faqQ${i}`), a: t(`faqA${i}`) }));
 
   return (
     <section id="faq" className="section section--tint">

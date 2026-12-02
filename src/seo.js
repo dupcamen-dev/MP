@@ -4,12 +4,12 @@
 export const SITE_URL = 'https://www.millionpixels.dev';
 
 export const LOCALE_PATH = { en: '/', uk: '/uk', pl: '/pl' };
-export const OG_LOCALE = { en: 'en_US', uk: 'uk_UA', pl: 'pl_PL' };
+export const OG_LOCALE = { en: 'en_GB', uk: 'uk_UA', pl: 'pl_PL' };
 
 const HOME = {
   en: {
-    title: 'Millionpixels — Website + SEO in 7 Days | Web Studio',
-    description: 'Millionpixels is a web studio that builds a working website and sets up its SEO — not just a pretty page. Live and found on Google in 7 days.',
+    title: 'Web Design London from £200 — Website + SEO in 7 Days | Millionpixels',
+    description: 'Affordable web design for London small businesses. A custom website with SEO set up, live and found on Google in 7 days. Landing pages from £200, business sites from £475.',
   },
   uk: {
     title: 'Millionpixels — сайт під ключ із SEO за 7 днів | Веб-студія',

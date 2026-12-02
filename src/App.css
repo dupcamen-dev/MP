@@ -1147,7 +1147,8 @@ html[data-ready] [data-hero] { opacity: 1; transform: none; }
   font-size: 13.5px; line-height: 1.45;
   animation: modal-in 0.5s var(--ease-out) 1s both;
 }
-.cookie p { flex: 1; }
+.cookie { flex-wrap: wrap; }
+.cookie p { flex: 1 1 200px; }
 
 .to-top {
   position: fixed; z-index: 50;

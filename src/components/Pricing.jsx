@@ -158,9 +158,27 @@ function usePriceData(tp) {
   return { packages, sections };
 }
 
+// The English site targets London, so it leads with pounds; "$250" → "£200" (≈0.8, rounded to £5).
+const roundGbp = (n) => (Math.round((parseInt(n.replace(/,/g, ''), 10) * 0.8) / 5) * 5).toLocaleString('en-GB');
+const toGbp = (s) => s.replace(/\$([\d,]+)(?:–([\d,]+))?/g, (_, a, b) => `£${roundGbp(a)}${b ? `–${roundGbp(b)}` : ''}`);
+const plnPart = (alt) => (alt || '').split(' · ').slice(1).join(' · ');
+
+function inPounds({ packages, sections }) {
+  return {
+    // Packages already carry hand-picked pound prices in `alt` ("£475 · 2,375 PLN") — use those.
+    packages: packages.map((p) => ({ ...p, price: (p.alt || '').split(' · ')[0] || toGbp(p.price), alt: [p.price, plnPart(p.alt)].filter(Boolean).join(' · ') })),
+    sections: sections.map((s) => ({
+      ...s,
+      rows: s.rows?.map((r) => (r.price.includes('£') ? r : { ...r, price: toGbp(r.price) })),
+      tiers: s.tiers?.map((tr) => ({ ...tr, range: toGbp(tr.range), alt: [tr.range, plnPart(tr.alt)].filter(Boolean).join(' · ') })),
+    })),
+  };
+}
+
 export default function Pricing({ onBook }) {
-  const { t, tp } = useI18n();
-  const { packages, sections } = usePriceData(tp);
+  const { t, tp, locale } = useI18n();
+  const priceData = usePriceData(tp);
+  const { packages, sections } = locale === 'en' ? inPounds(priceData) : priceData;
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState(0);
   const uid = useId();
@@ -178,7 +196,7 @@ export default function Pricing({ onBook }) {
             </h2>
           </div>
           <p className="lead">
-            {tp('Bespoke development tailored to your business — quoted in')} USD, GBP {tp('and')} PLN.{' '}
+            {tp('Bespoke development tailored to your business — quoted in')} {locale === 'en' ? 'GBP, USD' : 'USD, GBP'} {tp('and')} PLN.{' '}
             {tp('Every build ships production-ready with')} {tp('SEO, security and performance baked in from day one.')}
           </p>
         </Reveal>

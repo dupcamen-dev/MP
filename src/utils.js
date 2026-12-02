@@ -28,7 +28,13 @@ export const CONTACT = {
   email: 'dupcamen@gmail.com',
   telegram: 'https://t.me/NothingUA',
   telegramHandle: '@NothingUA',
+  whatsappNumber: '380636993797',
+  whatsappDisplay: '+380 63 699 3797',
 };
+
+// wa.me link with a pre-filled first message in the visitor's language.
+export const whatsappUrl = (text) =>
+  `https://wa.me/${CONTACT.whatsappNumber}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
 
 export const NAV = [
   { key: 'navWork', id: 'showcase' },

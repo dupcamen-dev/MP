@@ -1,0 +1,47 @@
+# Millionpixels
+
+> Millionpixels is a small web studio that builds affordable websites with SEO for London small businesses — restaurants, cafés, caterers, studios, shops and startups. Every site is custom-built, set up for Google search and goes live in 7 days. Prices start at £200.
+
+Website: https://www.millionpixels.dev/
+Languages: English, Ukrainian (https://www.millionpixels.dev/uk), Polish (https://www.millionpixels.dev/pl)
+Area served: London and the rest of the United Kingdom (remote, worldwide on request)
+Contact: WhatsApp +380 63 699 3797 (https://wa.me/380636993797) · dupcamen@gmail.com · Telegram https://t.me/NothingUA
+Replies to new requests within 24 hours.
+
+## Prices (from, in GBP)
+
+- Landing page website (1 page, custom design, contact form, basic SEO, analytics, launch): from £200
+- Business website (5–10 pages, content management, forms, basic SEO, analytics): from £475
+- Online store (catalogue, cart, checkout, payments, order management, admin panel): from £1,000
+- Custom web app (backend, database, user accounts, admin dashboard): from £1,200
+- Support after launch: from £40/month
+- Every build includes technical SEO setup, mobile-friendly design, 30 days of support and full ownership of the code and accounts.
+
+## How it works
+
+1. Day 1 — Scope: goals, pages and target search keywords agreed before work starts. Fixed quote.
+2. Days 2–6 — Build: the site and its SEO are built; the client sees progress every 24 hours.
+3. Day 7 — Ship: the site goes live on the client's domain, indexed in Google Search Console.
+
+## Selected work
+
+- Zhyto (https://zhyto.london) — homemade varenyky restaurant and delivery, London
+- Angry Spanish (https://angry-spanish.vercel.app/) — Spanish-Mexican kitchen residency with table booking, Brick Lane, London
+- Cine Riccio (https://www.cinericcio.com/) — independent film studio, London
+- Raqt Fuel (https://www.raqtfuel.com) — catering company, UK
+- TopStatus (https://topstatus.space/) — uptime monitoring SaaS with crypto payments
+- Mebli Chortkiv (https://mebli-chortkiv.vercel.app/) — bespoke furniture workshop catalogue
+- Nouri (https://nouri-normal.vercel.app/) — meal-planning web app
+- Kadub (https://webdeploy-rouge.vercel.app/) — browser strategy game
+
+## Good fit for
+
+- London restaurants, cafés, takeaways and caterers that need a menu, booking or ordering site
+- Independent studios, salons, trades and local services that need to be found on Google
+- Founders who need an MVP, web app or online store quickly and on a small budget
+
+## Pages
+
+- Home and full price list: https://www.millionpixels.dev/
+- Privacy policy: https://www.millionpixels.dev/privacy
+- Terms of service: https://www.millionpixels.dev/terms

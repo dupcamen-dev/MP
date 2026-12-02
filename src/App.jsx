@@ -21,6 +21,7 @@ import LoginPage from './components/LoginPage';
 import CookieConsent from './components/CookieConsent';
 import PrivacyTerms from './components/PrivacyTerms';
 import { initSmoothScroll } from './smoothScroll';
+import { initClickTracking } from './analytics';
 import { Marquee, useSpotlight } from './components/Motion';
 
 // Public pages live on real paths (/privacy, /terms) so search engines can index them;
@@ -62,6 +63,7 @@ function useRouteMeta(route) {
 
 function Site({ onBook }) {
   useEffect(() => initSmoothScroll(), []);
+  useEffect(() => initClickTracking(), []);
   useSpotlight();
   return (
     <>
